@@ -1,0 +1,6 @@
+{
+  "name": "WORKER SINU",
+  "description": "Har Worker Ka Free Digital Sinu — Real Salary & OT Calculator, Attendance, Document Vault, Jobs, Skills, and Worker Saathi AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
